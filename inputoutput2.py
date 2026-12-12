@@ -1,0 +1,8 @@
+Name=input("Enter your name:")
+m1=int(input("Enter Your value:"))
+m2=int(input("Enter Your value:"))
+m3=int(input("Enter Your value:"))
+print("Stuent Name:",Name)
+print("Tamil Mark:",m1)
+print("English Mark:",m2)
+print("Maths Mark:",m3)
